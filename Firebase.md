@@ -37,7 +37,7 @@ sessions/
 ```
 
 
-### UI <--> Firebase interactions
+### UI ↔ Firestore data flow
 
 ```mermaid
 sequenceDiagram
