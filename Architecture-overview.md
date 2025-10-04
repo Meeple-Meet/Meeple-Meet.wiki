@@ -58,4 +58,4 @@ Database
 ## 📎 Related Pages
 - [UML Diagram](to be added)
 - [Data Models](to be added)
-- [Concept Definitions](meeple-meet--definitions)
+- [Concept Definitions](Concept-definitions)
