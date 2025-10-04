@@ -8,9 +8,12 @@ Message
 ├─ senderId: String
 └─ createdAt: Timestamp
 
-Session
+Discussion
+├─ name: String
+├─ description: String
 ├─ messages: List<Message>
 ├─ participants: List<String>
+├─ admins: List<String>
 └─ createdAt: Timestamp
 ```
  
@@ -19,17 +22,17 @@ Session
 ```
 users/
 ├─ {userId}/
-	├─ sessions/
-	    ├─ {sessionId}/
-	        ├─ sessionId: String
-	        ├─ lastMsg: String?
-	        ├─ lastMsgAt: Timestamp
-	        └─ unreadCount: Int
+    ├─ sessions/
+        ├─ {sessionId}/
+            ├─ sessionId: String
+	    ├─ lastMsg: String?
+	    ├─ lastMsgAt: Timestamp
+	    └─ unreadCount: Int
 
-sessions/
-├─ {sessionId}/
-	├─ name: String
-	├─ description: String
+discussions/
+├─ {discussionId}/
+    ├─ name: String
+    ├─ description: String
     ├─ messages: List<Message>
     ├─ participants: List<String>
     ├─ admins: List<String>
