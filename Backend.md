@@ -22,9 +22,9 @@ users/
 ├─ {userId}/
     ├─ sessions/
         ├─ {sessionId}/
-            ├─ sessionId: String
 	    ├─ lastMsg: String?
-	    ├─ lastMsgAt: Timestamp
+	    ├─ lastMsgSender: String?
+	    ├─ lastMsgAt: Timestamp?
 	    └─ unreadCount: Int
 
 discussions/
