@@ -1,6 +1,4 @@
-# Firebase v1
-
-## Data Structures
+# Data Structures
 
 ```
 Message
@@ -17,7 +15,7 @@ Discussion
 └─ createdAt: Timestamp
 ```
  
-## Firestore Collections
+# Firestore Collections
 
 ```
 users/
@@ -40,9 +38,9 @@ discussions/
 ```
 
 
-## UI ↔ Firestore data flow
+# UI ↔ Firestore data flow
 
-### Initial page load
+## Initial page load
 ```mermaid
 sequenceDiagram
 Session Screen ->> Firebase: Load all session previews at: users/{userId}/sessions
@@ -51,7 +49,7 @@ Firebase -->> Session Screen: Session preview data to be rendered / 404
 Firebase -->> Session Screen: Notify when a new message is received / 404
 ```
 
-### User create's a session
+## User create's a session
 ```mermaid
 sequenceDiagram
 Session Screen ->> Firebase: Create the session at: sessions/{sessionId}
@@ -59,7 +57,7 @@ Session Screen ->> Firebase: Create the session preview at: users/{userId}/sessi
 Firebase -->> Session Screen: Ok / 404
 ```
 
-### User clicks on a session preview
+## User clicks on a session preview
 ```mermaid
 sequenceDiagram
 Session Screen ->> Firebase: Load the session at: sessions/{sessionId}
@@ -67,7 +65,7 @@ Firebase -->> Session Screen: Session data to be rendered / 404
 Firebase -->> Session Screen: Notify other participants / 404
 ```
 
-### User sends a message
+## User sends a message
 ```mermaid
 sequenceDiagram
 Session Screen ->> Firebase: Add it to sessions/{sessionId}/messages
@@ -78,7 +76,7 @@ Firebase -->> Session Screen: Ok / 404
 Firebase -->> Session Screen: Notify other participants / 404
 ```
 
-### User deletes a message
+## User deletes a message
 ```mermaid
 sequenceDiagram
 Session Screen ->> Firebase: Remove it from sessions/{sessionId}/messages
@@ -89,7 +87,7 @@ Firebase -->> Session Screen: Ok / 404
 Firebase -->> Session Screen: Notify other participants / 404
 ```
 
-### User delete's a session
+## User delete's a session
 ```mermaid
 sequenceDiagram
 Session Screen ->> Firebase: Delete the session at: sessions/{sessionId}
