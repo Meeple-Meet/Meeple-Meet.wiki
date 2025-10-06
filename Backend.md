@@ -1,41 +1,62 @@
 # Data Structures
 
+#### DiscussionPreview
 ```
-Message
-├─ content: String
-├─ senderId: String
-└─ createdAt: Timestamp
+lastMsg: String?
+lastMsgSender: String?
+lastMsgAt: Timestamp?
+unreadCount: Int
+```
 
+#### Account
+```
+name: String
+previews: List<DiscussionPreview>
+```
+
+#### Message
+```
+content: String
+senderId: String
+createdAt: Timestamp
+```
+
+#### Discussion
+```
 Discussion
-├─ name: String
-├─ description: String
-├─ messages: List<Message>
-├─ participants: List<String>
-├─ admins: List<String>
-└─ createdAt: Timestamp
+name: String
+description: String
+messages: List<Message>
+participants: List<String>
+admins: List<String>
+createdAt: Timestamp
 ```
  
 # Firestore Collections
 
-```
-users/
-├─ {userId}/
-    ├─ sessions/
-        ├─ {sessionId}/
-	    ├─ lastMsg: String?
-	    ├─ lastMsgSender: String?
-	    ├─ lastMsgAt: Timestamp?
-	    └─ unreadCount: Int
 
+<pre>
+accounts/
+├─ <a href="#account">{accountId}</a>/
+    ├─ name: String
+    └─ discussions/
+        └─ <a href="#discussionpreview">{discussionId}</a>/
+            ├─ lastMsg: String?
+            ├─ lastMsgSender: String?
+            ├─ lastMsgAt: Timestamp?
+            └─ unreadCount: Int
+</pre>
+
+<pre>
 discussions/
-├─ {discussionId}/
+├─ <a href="#discussion">{discussionId}</a>/
     ├─ name: String
     ├─ description: String
     ├─ messages: List<Message>
     ├─ participants: List<String>
     ├─ admins: List<String>
     └─ createdAt: Timestamp
-```
+</pre>
 
 
 # UI ↔ Firestore data flow
