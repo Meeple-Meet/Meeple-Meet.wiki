@@ -5,7 +5,7 @@
 lastMsg: String?
 lastMsgSender: String?
 lastMsgAt: Timestamp?
-unreadCount: Int
+unreadCount: UInt
 ```
 
 #### Account
@@ -44,7 +44,7 @@ accounts/
             ├─ lastMsg: String?
             ├─ lastMsgSender: String?
             ├─ lastMsgAt: Timestamp?
-            └─ unreadCount: Int
+            └─ unreadCount: UInt
 </pre>
 
 <pre>
