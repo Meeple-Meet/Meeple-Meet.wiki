@@ -39,7 +39,7 @@ createdAt: Timestamp
 accounts/
 ├─ <a href="#account">{accountId}</a>/
     ├─ name: String
-    └─ discussions/
+    └─ previews/
         └─ <a href="#discussionpreview">{discussionId}</a>/
             ├─ lastMsg: String?
             ├─ lastMsgSender: String?
