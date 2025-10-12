@@ -34,6 +34,11 @@ createdAt: Timestamp
  
 # Firestore Collections
 
+<pre>
+accountHandles/
+├─ {handle}/
+    ├─ accountId: String
+</pre>
 
 <pre>
 accounts/
