@@ -69,55 +69,55 @@ discussions/
 ## Initial page load
 ```mermaid
 sequenceDiagram
-Session Screen ->> Firebase: Load all session previews at: users/{userId}/sessions
-Session Screen ->> Firebase: Add listeners to all sessions for new messages
-Firebase -->> Session Screen: Session preview data to be rendered / 404
-Firebase -->> Session Screen: Notify when a new message is received / 404
+Discussion Preview Screen ->> Firebase: Load all discussion previews at: users/{userId}/sessions
+Discussion Preview Screen ->> Firebase: Add listeners to all sessions for new messages
+Firebase -->> Discussion Preview Screen: Discussion preview data to be rendered / 404
+Firebase -->> Discussion Preview Screen: Notify when a new message is received / 404
 ```
 
 ## User create's a session
 ```mermaid
 sequenceDiagram
-Session Screen ->> Firebase: Create the session at: sessions/{sessionId}
-Session Screen ->> Firebase: Create the session preview at: users/{userId}/sessions/{sessionId}
-Firebase -->> Session Screen: Ok / 404
+Discussion Create Screen ->> Firebase: Create the discussion at: discussions/{discussionId}
+Discussion Create Screen ->> Firebase: Create the discussion preview at: accounts/{accountId}/previews/{discussionId}
+Firebase -->> Discussion Create Screen: Ok / 404
 ```
 
 ## User clicks on a session preview
 ```mermaid
 sequenceDiagram
-Session Screen ->> Firebase: Load the session at: sessions/{sessionId}
-Firebase -->> Session Screen: Session data to be rendered / 404
-Firebase -->> Session Screen: Notify other participants / 404
+Discussion Screen ->> Firebase: Load the discussion at: discussion/{discussionId}
+Firebase -->> Discussion Screen: Session data to be rendered / 404
+Firebase -->> Discussion Screen: Notify other participants / 404
 ```
 
 ## User sends a message
 ```mermaid
 sequenceDiagram
-Session Screen ->> Firebase: Add it to sessions/{sessionId}/messages
-Session Screen ->> Firebase: Set it to users/{userId}/sessions/{sessionId}/lastMsg for each participant
-Session Screen ->> Firebase: Set it to users/{userId}/sessions/{sessionId}/lastMsgAt for each participant
-Session Screen ->> Firebase: Increment users/{userId}/sessions/{sessionId}/unreadCount for each participant
-Firebase -->> Session Screen: Ok / 404
-Firebase -->> Session Screen: Notify other participants / 404
+Discussion Screen ->> Firebase: Add it to discussion/{discussionId}/messages
+Discussion Screen ->> Firebase: Set it to users/{userId}/previews/{discussionId}/lastMsg for each participant
+Discussion Screen ->> Firebase: Set it to users/{userId}/previews/{discussionId}/lastMsgAt for each participant
+Discussion Screen ->> Firebase: Increment users/{userId}/previews/{discussionId}/unreadCount for each participant
+Firebase -->> Discussion Screen: Ok / 404
+Firebase -->> Discussion Screen: Notify other participants / 404
 ```
 
 ## User deletes a message
 ```mermaid
 sequenceDiagram
-Session Screen ->> Firebase: Remove it from sessions/{sessionId}/messages
-Session Screen ->> Firebase: Set it to users/{userId}/sessions/{sessionId}/lastMsg for each participant if needed
-Session Screen ->> Firebase: Set it to users/{userId}/sessions/{sessionId}/lastMsgAt for each participant if needed
-Session Screen ->> Firebase: Decrement users/{userId}/sessions/{sessionId}/unreadCount for each participant if needed
-Firebase -->> Session Screen: Ok / 404
-Firebase -->> Session Screen: Notify other participants / 404
+Discussion Edit Screen ->> Firebase: Remove it from discussions/{sessionId}/messages
+Discussion Edit Screen ->> Firebase: Set it to users/{userId}/previews/{discussionId}/lastMsg for each participant if needed
+Discussion Edit Screen ->> Firebase: Set it to users/{userId}/previews/{discussionId}/lastMsgAt for each participant if needed
+Discussion Edit Screen ->> Firebase: Decrement users/{userId}/previews/{discussionId}/unreadCount for each participant if needed
+Firebase -->> Discussion Edit Screen: Ok / 404
+Firebase -->> Discussion Edit Screen: Notify other participants / 404
 ```
 
 ## User delete's a session
 ```mermaid
 sequenceDiagram
-Session Screen ->> Firebase: Delete the session at: sessions/{sessionId}
-Session Screen ->> Firebase: Delete the session preview at: users/{userId}/sessions/{sessionId} for each participant
-Firebase -->> Session Screen: Ok / 404
-Firebase -->> Session Screen: Notify other participants / 404
+Discussion Edit Screen ->> Firebase: Delete the discussion at: discussion/{discussionId}
+Discussion Edit Screen ->> Firebase: Delete the discussion preview at: users/{userId}/previews/{discussionId} for each participant
+Firebase -->> Discussion Edit Screen: Ok / 404
+Firebase -->> Discussion Edit Screen: Notify other participants / 404
 ```
