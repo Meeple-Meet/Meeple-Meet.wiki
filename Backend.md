@@ -37,7 +37,7 @@ createdAt: Timestamp
 <pre>
 accountHandles/
 ├─ {handle}/
-    ├─ accountId: String
+    └─ accountId: String
 </pre>
 
 <pre>
