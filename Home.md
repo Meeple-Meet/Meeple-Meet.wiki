@@ -1,2 +1,44 @@
-Welcome to the Meeple-Meet wiki!
-Here will be all the up-to-date decisions, processes concerning the project.
+# 🎲 Welcome to the Meeple Meet Wiki!
+
+This wiki serves as a comprehensive guide to the **Meeple Meet** project. Here, you’ll find all the resources you need to understand the app’s architecture, user flows, and development guidelines.
+
+---
+
+## 📦 Project Overview
+
+Meeple Meet is a mobile application that enables users to:
+- Discover and join game sessions
+- Chat with participants in private discussions
+- Engage in public feeds with the broader community
+
+---
+
+## 📁 Deliverables
+
+- **Figma Mockups**: [View user flows](https://www.figma.com/design/YtXD7PIECOns2YjYrfNuI3/First-Drafts?node-id=505-4049&t=GBkrFG6MR1oyU6Jc-1)
+- **Architecture Diagram**: [Open diagram](https://github.com/Meeple-Meet/Meeple-Meet/blob/Wiki-add-architecture-diagram/docs/architecture%20diagram.png)
+- **APK Build**: [Download latest APK](https://github.com/Meeple-Meet/Meeple-Meet/actions/workflows/apk-builder.yml)
+
+- **Scrum Documents**:
+  - [Stand-up meetings](https://docs.google.com/spreadsheets/d/1JUiSW4DC2DcqjLld-pyQq85as_DJ_yqHZK91_lsi6VE/edit?usp=sharing)
+  - [Sprint retrospectives](https://docs.google.com/spreadsheets/d/14Nc9gHUyZuUbrTBoSBvvthqVzQ2x2BhOB_kNf-rOhyY/edit?usp=sharing)
+  - [Individual Retrospectives - Thomas Picart](https://docs.google.com/spreadsheets/d/17W3r5RIYbmXwXYS0q6_xZDqjNKXqLkLARdv8q5KwRSg/edit?usp=sharing)
+  - [Individual Retrospectives - Your name](link_to_your_individual_retrospective)
+  - [Individual Retrospectives - Your name](link_to_your_individual_retrospective)
+  - [Individual Retrospectives - Your name](link_to_your_individual_retrospective)
+  - [Individual Retrospectives - Your name](link_to_your_individual_retrospective)
+  - [Individual Retrospectives - Your name](link_to_your_individual_retrospective)
+  - [Individual Retrospectives - Your name](link_to_your_individual_retrospective)
+
+---
+
+## 📚 Other Resources
+
+- **EPICs and User Stories**: [Explore breakdown](https://github.com/Meeple-Meet/Meeple-Meet/wiki/Epics-&-Users-stories)
+- **Architecture**: [View models interactions](https://github.com/Meeple-Meet/Meeple-Meet/wiki/Architecture-overview)
+- **Concept Definitions**: [Glossary](https://github.com/Meeple-Meet/Meeple-Meet/wiki/Concept-definitions)
+- **Backend Overview**: [Structures & Services](https://github.com/Meeple-Meet/Meeple-Meet/wiki/Backend)
+
+---
+
+Feel free to navigate the pages to dive deeper into specific topics and contribute to the documentation as the project evolves!
