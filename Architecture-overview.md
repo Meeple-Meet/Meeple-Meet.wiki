@@ -62,6 +62,6 @@ Database
 
 
 ## 📎 Related Pages
-- [UML Diagram](https://github.com/Meeple-Meet/Meeple-Meet/wiki/Backend#data-structures)
-- [Data Models](to be added)
+- [UML Diagram](https://github.com/Meeple-Meet/Meeple-Meet/blob/Wiki-add-architecture-diagram/docs/architecture%20diagram.png)
+- [Data Models](https://github.com/Meeple-Meet/Meeple-Meet/wiki/Backend#data-structures)
 - [Concept Definitions](Concept-definitions)
