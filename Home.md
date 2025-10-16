@@ -23,7 +23,7 @@ Meeple Meet is a mobile application that enables users to:
   - [Stand-up meetings](https://docs.google.com/spreadsheets/d/1JUiSW4DC2DcqjLld-pyQq85as_DJ_yqHZK91_lsi6VE/edit?usp=sharing)
   - [Sprint retrospectives](https://docs.google.com/spreadsheets/d/14Nc9gHUyZuUbrTBoSBvvthqVzQ2x2BhOB_kNf-rOhyY/edit?usp=sharing)
   - [Individual Retrospectives - Thomas Picart](https://docs.google.com/spreadsheets/d/17W3r5RIYbmXwXYS0q6_xZDqjNKXqLkLARdv8q5KwRSg/edit?usp=sharing)
-  - [Individual Retrospectives - Your name](link_to_your_individual_retrospective)
+  - [Individual Retrospectives - Antoine Bastide](https://docs.google.com/spreadsheets/d/1U7bEgL17muIOUBj8H6rlGhaY0DM65dJwB9ayDLRAVQc/edit?usp=sharing)
   - [Individual Retrospectives - Your name](link_to_your_individual_retrospective)
   - [Individual Retrospectives - Your name](link_to_your_individual_retrospective)
   - [Individual Retrospectives - Your name](link_to_your_individual_retrospective)
