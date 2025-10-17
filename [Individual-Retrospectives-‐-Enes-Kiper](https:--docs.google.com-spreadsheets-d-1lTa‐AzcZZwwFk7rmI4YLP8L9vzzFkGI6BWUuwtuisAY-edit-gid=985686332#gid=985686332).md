@@ -1,0 +1,1 @@
+[Individual Retrospectives - Enes Kiper](https://docs.google.com/spreadsheets/d/1lTa-AzcZZwwFk7rmI4YLP8L9vzzFkGI6BWUuwtuisAY/edit gid=985686332#gid=985686332)
