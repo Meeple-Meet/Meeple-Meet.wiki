@@ -11,6 +11,7 @@ unreadCount: UInt
 #### Account
 ```
 name: String
+handle: String
 previews: List<DiscussionPreview>
 ```
 
