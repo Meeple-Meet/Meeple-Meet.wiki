@@ -1,9 +1,9 @@
-# 🏗️ Meeple Meet – Architecture Overview
+# Meeple Meet – Architecture Overview
 
 > This page provides a textual overview of the application’s architecture and user flow.  
 > For a detailed structural view, see the UML diagram (linked below (add link!!!)).
 
-## 🌐 General Overview
+## General Overview
 Meeple Meet follows a **modular architecture** built around three main domains:
 
 1. **Sessions** — Creating and joining game sessions  
@@ -12,7 +12,7 @@ Meeple Meet follows a **modular architecture** built around three main domains:
 
 Each domain has both a **data model** (e.g., Session, Discussion, Feed) and **UI screens** that interact through the backend API.
 
-## 🧱 Main Screens
+## Main Screens
 
 | Screen | Description |
 |--------|--------------|
@@ -25,14 +25,14 @@ Each domain has both a **data model** (e.g., Session, Discussion, Feed) and **UI
 | **FeedsOverview** | Displays the list of public feeds available on the platform. |
 | **Feed** | Interface for viewing and posting messages in a specific public feed. |
 
-## 🔄 Typical User Flow
+## Typical User Flow
 1. A user **logs in** or **signs up**.  
 2. They view the **SessionsOverview** screen and select or create a session.  
 3. Upon joining, they gain access to that session’s **Discussion**.  
 4. In parallel, the user can explore **Feeds** for public discussions and community interaction.  
 5. All communication (session data, discussions, feeds) flows through a centralized backend API.
 
-## 🧩 High-Level Architecture (Text Description)
+## High-Level Architecture (Text Description)
 ```
 Frontend (Mobile)
  ├── Login / Signup
@@ -54,14 +54,14 @@ Database
  ├── Discussions
  └── Feeds
 ```
-## 🖼️ Architecture Diagram</h3>
+## Architecture Diagram</h3>
 <p align="center">
   <img src="https://github.com/Meeple-Meet/Meeple-Meet/blob/Wiki-add-architecture-diagram/docs/architecture%20diagram.png?raw=true" alt="Meeple Meet Architecture Diagram" width="700"/>
 </p>
 <p align="center"><em>High-level visual representation of the system’s structure</em></p>
 
 
-## 📎 Related Pages
+## Related Pages
 - [UML Diagram](https://github.com/Meeple-Meet/Meeple-Meet/blob/Wiki-add-architecture-diagram/docs/architecture%20diagram.png)
 - [Data Models](https://github.com/Meeple-Meet/Meeple-Meet/wiki/Backend#data-structures)
 - [Concept Definitions](Concept-definitions)
