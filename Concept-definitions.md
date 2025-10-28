@@ -1,9 +1,9 @@
-# 📘 Meeple Meet – Definitions
+# Meeple Meet – Definitions
 
 > This page defines the core concepts used throughout the Meeple Meet application.  
 > These definitions ensure consistent understanding between developers, designers, and stakeholders.
 
-## 🧩 Core Concepts
+## Core Concepts
 
 ### Session
 A **Session** represents a board game event organized by a user.  
