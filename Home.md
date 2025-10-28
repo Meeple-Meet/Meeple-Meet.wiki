@@ -4,7 +4,7 @@ This wiki serves as a comprehensive guide to the **Meeple Meet** project. Here, 
 
 ---
 
-## 📦 Project Overview
+## Project Overview
 
 Meeple Meet is a mobile application that enables users to:
 - Discover and join game sessions
@@ -13,7 +13,7 @@ Meeple Meet is a mobile application that enables users to:
 
 ---
 
-## 📁 Deliverables
+## Deliverables
 
 - **Figma Mockups**: [View user flows](https://www.figma.com/design/YtXD7PIECOns2YjYrfNuI3/First-Drafts?node-id=505-4049&t=GBkrFG6MR1oyU6Jc-1)
 - **Architecture Diagram**: [Open diagram](https://github.com/Meeple-Meet/Meeple-Meet/wiki/Architecture-overview#%EF%B8%8F-architecture-diagram)
@@ -32,7 +32,7 @@ Meeple Meet is a mobile application that enables users to:
 
 ---
 
-## 📚 Other Resources
+## Other Resources
 
 - **EPICs and User Stories**: [Explore breakdown](https://github.com/Meeple-Meet/Meeple-Meet/wiki/Epics-&-Users-stories)
 - **Architecture**: [View models interactions](https://github.com/Meeple-Meet/Meeple-Meet/wiki/Architecture-overview)
