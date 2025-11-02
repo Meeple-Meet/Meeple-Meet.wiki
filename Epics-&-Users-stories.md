@@ -53,11 +53,11 @@ Allow users to easily find sessions that match their preferences, so that they c
 **Description:**  
 Allow shop owners to manage their venues and available resources, so that players can reserve tables and access games in a structured way.
 
-**User Stories:**  
-- As a shop user, I want to add table space at certain schedules, so that player users can choose to reserve this space to play.  
+**User Stories:** 
+- As a shop owner, I want my shop to be discoverable in the app, so that players can find it and consider it for their sessions. 
+- As a shop owner, I want to add table space at certain schedules, so that player users can choose to reserve this space to play.  
 - As a player user, I want to reserve an available table space, so that we can use it as our session location.  
 - As a player user, I want to use the GPS sensor, so that I can find the closest shops (with or without available table spaces).  
-- As a shop user, I want to share my playing collection, so that players reserving a table space at my location can reserve a desired game.  
 
 ---
 
