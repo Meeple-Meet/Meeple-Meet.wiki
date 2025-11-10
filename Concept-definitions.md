@@ -32,8 +32,8 @@ It allows the participants of that session to communicate about details, logisti
 **Example:**  
 > Members of the *Catan Friday Night* session discuss who brings the board and snacks.
 
-### Feed
-A **Feed** is a public discussion thread not tied to any specific [Session](#session).  
+### Post
+A **Post** is a public discussion thread not tied to any specific [Session](#session).  
 It serves as a general discussion space for all users.
 
 **Key characteristics:**
@@ -42,7 +42,7 @@ It serves as a general discussion space for all users.
 - Used for topics such as finding new games, sharing experiences, or organizing future events
 
 **Example:**  
-> A user posts on a feed titled *Looking for players in Lausanne* to find others interested in a new game night.
+> A user posts on a post titled *Looking for players in Lausanne* to find others interested in a new game night.
 
 ### User
 A **User** is a registered participant of Meeple Meet.  
