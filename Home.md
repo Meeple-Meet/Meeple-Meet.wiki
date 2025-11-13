@@ -27,7 +27,7 @@ Meeple Meet is a mobile application that enables users to:
   - [Individual Retrospectives - Nil Angelo Samaha](https://docs.google.com/spreadsheets/d/1lmlAXImGQmHNijPaL4iMqk8x62qawha-cg8MEymhKP8/edit?usp=sharing)
   - [Individual Retrospectives - Alexandre Hatem](https://docs.google.com/spreadsheets/d/1lTa-AzcZZwwFk7rmI4YLP8L9vzzFkGI6BWUuwtuisAY/edit?usp=sharing)
   - [Individual Retrospectives - Enes Kiper](https://docs.google.com/spreadsheets/d/1lTa-AzcZZwwFk7rmI4YLP8L9vzzFkGI6BWUuwtuisAY/edit?gid=0#gid=0)
-  - [Individual Retrospectives - Your name](link_to_your_individual_retrospective)
+  - [Individual Retrospectives - Marco Lourenço](https://docs.google.com/spreadsheets/d/1tLivWVvfDX02ffHqi7qVps3u1An49xIjy2BEI76QJbM/edit?gid=0#gid=0)
   - [Individual Retrospectives - Your name](link_to_your_individual_retrospective)
 
 ---
