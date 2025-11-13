@@ -15,7 +15,7 @@ Meeple Meet is a mobile application that enables users to:
 
 ## Deliverables
 
-- **Figma Mockups**: [View user flows](https://www.figma.com/design/YtXD7PIECOns2YjYrfNuI3/First-Drafts?node-id=505-4049&t=GBkrFG6MR1oyU6Jc-1)
+- **Figma Mockups**: [View user flows](https://www.figma.com/design/YtXD7PIECOns2YjYrfNuI3/First-Drafts?node-id=851-5250&t=WeUyWMLhzHG2eRax-1)
 - **Architecture Diagram**: [Open diagram](https://github.com/Meeple-Meet/Meeple-Meet/wiki/Architecture-overview#%EF%B8%8F-architecture-diagram)
 - **APK Build**: [Download latest APK](https://github.com/Meeple-Meet/Meeple-Meet/actions/workflows/apk-builder.yml)
 
