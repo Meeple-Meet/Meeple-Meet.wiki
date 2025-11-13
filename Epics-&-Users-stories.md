@@ -17,7 +17,8 @@ Allow users to create and organize board game sessions, so that other interested
 - As a player user, I want to add conditions to my created board game session, so that players are aware of them beforehand.  
 - As a player user, I want to be able to choose the game through a large list, so that I can have a wide selection.  
 - As a player user, I want to add missing games, so that we can increase game diversity.  
-- As a player user, I want to send an invitation for a board session to other player(s) or custom group(s).  
+- As a player user, I want to send an invitation for a board session to other player(s) or custom group(s).
+- As a player user, I want to be able to see all of the sessions that I am going to take part in so that I can easily organize myself.  
 
 ---
 
