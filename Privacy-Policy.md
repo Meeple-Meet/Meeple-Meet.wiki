@@ -19,3 +19,9 @@ This application is currently distributed only for **internal testing** and demo
 ## Security
 - The features of the application are limited to demonstration use.
 - No sensitive data is stored or transmitted.
+
+## Account and Data Deletion
+- Users can delete their account directly from the application.  
+- Deleting the account will **immediately remove all associated data**, including messages, photos, and profile information.  
+- No user data is retained after account deletion.  
+
