@@ -56,7 +56,7 @@ Database
 ```
 ## Architecture Diagram</h3>
 <p align="center">
-  <img src="https://github.com/Meeple-Meet/Meeple-Meet/blob/main/docs/architecture%20diagram.png?raw=true" alt="Meeple Meet Architecture Diagram" width="700"/>
+  <img src="https://github.com/Meeple-Meet/Meeple-Meet/blob/main/docs/architecture-diagram-v3.png?raw=true" alt="Meeple Meet Architecture Diagram" width="700"/>
 </p>
 <p align="center"><em>High-level visual representation of the system’s structure</em></p>
 
